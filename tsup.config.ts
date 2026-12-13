@@ -1,0 +1,17 @@
+import { defineConfig } from "tsup";
+
+export default defineConfig([
+  {
+    entry: ["src/index.ts"],
+    format: ["esm"],
+    target: "node22",
+    clean: true,
+    banner: { js: "#!/usr/bin/env node" },
+  },
+  {
+    entry: ["src/library.ts"],
+    format: ["esm"],
+    target: "node22",
+    dts: true,
+  },
+]);

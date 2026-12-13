@@ -1,0 +1,54 @@
+{
+  "name": "@contagxt/repo",
+  "version": "0.1.1",
+  "description": "Link external git repos, repo subdirectories, or local directories through tiny .repo manifests",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "repo": "./dist/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/library.d.ts",
+      "import": "./dist/library.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chitootoo/repo_tool.git"
+  },
+  "homepage": "https://github.com/chitootoo/repo_tool",
+  "bugs": {
+    "url": "https://github.com/chitootoo/repo_tool/issues"
+  },
+  "keywords": [
+    "git",
+    "symlink",
+    "monorepo",
+    "vendoring",
+    "skills",
+    "cli"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsup && chmod +x dist/index.js",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsup": "^8.5.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.0"
+  }
+}
